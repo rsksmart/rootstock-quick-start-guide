@@ -36,7 +36,7 @@
     "binary-extensions": "^2.2.0",
     "blakejs": "^1.2.1",
     "bn.js": "^5.2.1",
-    "brace-expansion": "^1.1.11",
+    "brace-expansion": "^5.0.8",
     "braces": "^3.0.2",
     "brorand": "^1.1.0",
     "browser-level": "^1.0.1",
