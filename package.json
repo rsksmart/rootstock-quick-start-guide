@@ -18,7 +18,7 @@
   "dependencies": {
     "@openzeppelin/contracts": "^5.0.1",
     "abstract-level": "^1.0.4",
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.0",
     "aes-js": "^3.0.0",
     "agent-base": "^6.0.2",
     "aggregate-error": "^3.1.0",
